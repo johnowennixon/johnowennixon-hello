@@ -28,7 +28,7 @@
   },
   "scripts": {
     "build": "tsc",
-    "fix": "biome check src --apply",
+    "fix": "biome check src --write",
     "lint": "biome check src",
     "start": "node ./dist/index.js",
     "test": "true"
@@ -42,7 +42,7 @@
     "terminal-image": "2.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "1.9.4",
+    "@biomejs/biome": "2.6.10",
     "@types/react": "18.3.32",
     "typescript": "5.9.3"
   }

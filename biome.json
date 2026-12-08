@@ -3,7 +3,7 @@
   "formatter": {
     "enabled": true,
     "formatWithErrors": false,
-    "ignore": [],
+    "includes": ["**"],
     "attributePosition": "auto",
     "indentStyle": "space",
     "indentWidth": 2,
@@ -18,13 +18,21 @@
       "jsxQuoteStyle": "double",
       "quoteProperties": "asNeeded",
       "semicolons": "asNeeded",
-      "trailingComma": "all"
+      "trailingCommas": "all"
+    }
+  },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    },
+    "linter": {
+      "enabled": false
     }
   },
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "complexity": {
         "useArrowFunction": "error",
         "useLiteralKeys": "off",
@@ -33,7 +41,8 @@
       "correctness": {
         "noUnusedImports": "error",
         "noUnusedVariables": "error",
-        "noVoidTypeReturn": "off"
+        "noVoidTypeReturn": "off",
+        "noSwitchDeclarations": "error"
       },
       "performance": {
         "noDelete": "off"
@@ -63,7 +72,6 @@
         "useNamingConvention": "off",
         "useNodeAssertStrict": "error",
         "useShorthandAssign": "error",
-        "useSingleCaseStatement": "error",
         "useTemplate": "off"
       },
       "suspicious": {
@@ -72,7 +80,5 @@
       }
     }
   },
-  "organizeImports": {
-    "enabled": true
-  }
+  "assist": { "actions": { "source": { "organizeImports": "on" } } }
 }
