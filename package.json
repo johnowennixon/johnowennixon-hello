@@ -16,7 +16,7 @@
     "url": "https://github.com/johnowennixon/johnowennixon-hello.git"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "type": "module",
   "files": [
