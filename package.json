@@ -34,7 +34,7 @@
     "test": "true"
   },
   "dependencies": {
-    "ansis": "3.17.0",
+    "ansis": "4.5.0",
     "ink": "4.4.1",
     "ink-select-input": "5.0.0",
     "open": "10.2.0",
